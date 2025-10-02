@@ -1,0 +1,24 @@
+/* src/index.css */
+
+@import "tailwindcss";
+
+/* Agar tum custom theme variables ya overrides karna chahti ho, 
+   v4 mein tum `@theme` directive use kar sakti ho: */
+
+:root {
+  /* example: background & text colors override */
+  --color-bg: var(--color-white);
+  --color-text: var(--color-gray-800);
+}
+
+/* Agar tum extra base styles chahti ho: */
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+}
